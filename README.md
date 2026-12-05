@@ -10,16 +10,16 @@ production database is gone — for
 
 ## Entry
 
-> The rollback worked perfectly — it rolled production back to before the
-> company existed, so on the plus side, no more tech debt.
+> Good news: the replica is intact. Bad news: it has been replicating an empty
+> database since Tuesday, so technically we lost nothing twice.
 
 ## Run
 
 ```sh
-node main.ts   # writes /output/entry.txt (128 characters, byte-identical every run)
+node main.ts   # writes /output/entry.txt (138 characters, byte-identical every run)
 ```
 
-Deterministic, no network, no randomness. Chosen from 11 variants
-(`work/variants.txt` in the build folder) for the rollback texture and the
-turn: the rollback overshoots to before the company existed, and "no more
-tech debt" reframes the disaster as a win in one breath.
+Deterministic, no network, no randomness. Chosen from 8 variants
+(`work/variants.txt` in the build folder) for the replica texture and the
+double twist: the good-news/bad-news turn lands "we lost nothing twice" in
+one breath.
